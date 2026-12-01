@@ -1,0 +1,57 @@
+# Yerel yapılandırma ve kimlik bilgileri (yalnızca güvenli şablon izlenir)
+/config/*
+!/config/config.example.php
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cnf
+.aws/
+
+# Çalışma verileri: oturumlar, throttle JSON, çerezler ve günlükler
+/storage/**
+!/storage/logs/
+!/storage/logs/.gitkeep
+!/storage/sessions/
+!/storage/sessions/.gitkeep
+*cookie*
+*.log
+*.tmp
+*.pid
+
+# Özel yedekler; database/*.sql kaynak dosyaları izlenmeye devam eder
+/.backups/
+/backups/
+*.sql.gz
+*.sql.zip
+*.dump
+*.bak
+*.backup
+*.sql.bak
+*.sql.tmp
+*.sqlite
+*.sqlite3
+
+# Kullanıcı yüklemeleri
+/public/uploads/**
+!/public/uploads/news/
+!/public/uploads/news/.gitkeep
+!/public/uploads/events/
+!/public/uploads/events/.gitkeep
+
+# Yerel araçlar ve işletim sistemi
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+vendor/
+
+# Local coursework and shortcuts
+/Haber_Portali_Odevi*.txt
+*.webloc
+
+# Legacy demo photographs
+/public/assets/images/demo/

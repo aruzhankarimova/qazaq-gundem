@@ -1,0 +1,23 @@
+.admin-header { background: white; border-bottom: 3px solid var(--color-gold); }
+.admin-header-row, .admin-nav, .admin-heading, .admin-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.admin-header-row { padding-block: 18px; }
+.admin-header-row .brand-name { margin-right: auto; }
+.admin-nav a { padding: 10px 14px; color: var(--color-navy); font-weight: 700; }
+.admin-nav a[aria-current] { color: white; background: var(--color-navy); }
+.admin-main { max-width: 1080px; }
+.admin-heading { justify-content: space-between; margin-bottom: 24px; }
+.admin-button { display: inline-block; border: 0; border-radius: 5px; padding: 10px 16px; color: white; background: var(--color-primary-dark); cursor: pointer; }
+.admin-button:hover { background: var(--color-navy); color: white; }
+.admin-form { display: grid; gap: 16px; max-width: 760px; padding: clamp(16px,4vw,32px); border: 1px solid var(--color-border); border-radius: 8px; background: white; }
+.admin-login { margin-inline: auto; max-width: 480px; }
+.admin-field { display: grid; gap: 6px; font-weight: 600; min-width: 0; }
+.admin-field input, .admin-field select, .admin-field textarea { width: 100%; min-width: 0; padding: 10px; border: 1px solid #78898d; border-radius: 4px; font: inherit; font-weight: 400; color: var(--color-text); background: white; }
+.admin-check { display: flex; gap: 10px; align-items: baseline; }
+.admin-records { display: grid; gap: 10px; }
+.admin-records li { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px; background: white; border: 1px solid var(--color-border); border-radius: 6px; }
+.admin-records p { color: var(--color-text-muted); }
+.admin-actions a { text-decoration: underline; text-underline-offset: 3px; }
+.admin-danger, .admin-errors { color: #8e2531; }
+.admin-button.danger { background: #8e2531; }
+.admin-notice, .admin-errors { padding: 12px; border: 1px solid currentColor; border-radius: 4px; margin-bottom: 12px; }
+.admin-notice { color: var(--color-primary-dark); background: var(--color-primary-light); }

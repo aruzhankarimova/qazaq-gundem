@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#073B4C"/>
+            <stop offset="50%" stop-color="#006570"/>
+            <stop offset="100%" stop-color="#0099A8"/>
+        </linearGradient>
+        <pattern id="qoshqar" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+            <path d="M40,65 C30,65 20,55 20,42 C20,30 30,22 40,22 C48,22 54,27 54,34 C54,40 48,46 42,46" stroke="#D4AF37" stroke-width="2" fill="none" opacity="0.15"/>
+            <path d="M40,65 C50,65 60,55 60,42 C60,30 50,22 40,22 C32,22 26,27 26,34 C26,40 32,46 38,46" stroke="#D4AF37" stroke-width="2" fill="none" opacity="0.15"/>
+        </pattern>
+    </defs>
+    <rect width="800" height="500" fill="url(#bgGrad)"/>
+    <rect width="800" height="500" fill="url(#qoshqar)"/>
+    <!-- Central Steppe Sun & Emblem -->
+    <circle cx="400" cy="220" r="54" fill="#D4AF37" opacity="0.9"/>
+    <circle cx="400" cy="220" r="44" fill="#073B4C"/>
+    <polygon points="400,185 410,210 435,220 410,230 400,255 390,230 365,220 390,210" fill="#D4AF37"/>
+    <!-- Eagle Wings Motif -->
+    <path d="M260,300 C340,260 380,270 400,285 C420,270 460,260 540,300 C480,330 420,305 400,320 C380,305 320,330 260,300 Z" fill="#D4AF37" opacity="0.85"/>
+    <text x="400" y="380" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">QAZAQ GÜNDEM</text>
+    <text x="400" y="415" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="500" fill="#D4AF37" text-anchor="middle" letter-spacing="4">KAZAKİSTAN'A AÇILAN PENCERE</text>
+</svg>
