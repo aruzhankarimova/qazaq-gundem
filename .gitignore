@@ -55,3 +55,6 @@ vendor/
 
 # Legacy demo photographs
 /public/assets/images/demo/
+# Python cache
+__pycache__/
+*.py[cod]
