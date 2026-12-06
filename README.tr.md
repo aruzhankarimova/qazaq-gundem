@@ -1,7 +1,13 @@
 # Qazaq Gündem
 
 Qazaq Gündem, Kazakistan hakkında Türkçe okuyan öğrencilere ve genel okuyucuya yönelik bir haber ve etkinlik portalıdır. PHP 8.2 ve MySQL 8 ile geliştirilmiştir. Ziyaretçiler güncel haberleri, öne çıkanları ve etkinlik takvimini inceler. Yöneticiler haberleri, menüyü ve etkinlikleri düzenler.
+[![Canlı Demo](https://img.shields.io/badge/Canlı-Demo-008080?style=for-the-badge)](https://aruzhankarimova.github.io/qazaq-gundem/)
 
+## Canlı Demo
+
+[Qazaq Gündem'i keşfedin](https://aruzhankarimova.github.io/qazaq-gundem/)
+
+Canlı demo, özel bir Python dışa aktarma aracıyla oluşturulan ve GitHub Actions üzerinden otomatik olarak yayımlanan statik sürümdür. Demoyu incelemek için PHP veya MySQL kurulumu gerekmez.
 ## Kurulum
 
 1. MySQL 8'i başlatın. **Yeni ve boş bir kurulumda** yetkili MySQL hesabıyla `database/qazaq_gundem.sql` dosyasını içe aktarın. Mevcut çalışan proje veritabanını kullanıyorsanız bu adımı atlayın. Teslim SQL'i 7 kategori, 9 menü öğesi, 14 kaynaklı haber ve 4 Aralık 2026 etkinliği içerir. Etkinlikler tarihleri geçince arşive taşınır.
